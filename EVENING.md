@@ -9,3 +9,7 @@ Evening ferries depart hourly from Pier One to Lighthouse between 19:00 and 22:0
 | 19:22 | Lighthouse |
 
 Boarding closes three minutes before departure.
+
+## Weather Adjustments
+
+During coastal fog or heavy swell, evening departures follow the reduced-speed procedure in `WEATHER.md`.
