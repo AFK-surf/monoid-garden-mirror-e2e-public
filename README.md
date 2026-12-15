@@ -12,3 +12,7 @@ This fictional route runs from Pier One to Lighthouse.
 
 Run `python3 timetable.py` to print the schedule from `stops.csv`.
 The script uses only the Python standard library.
+
+## Rider notes
+
+Board at Pier One for Lighthouse.
