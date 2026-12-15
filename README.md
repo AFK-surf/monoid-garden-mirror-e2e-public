@@ -17,3 +17,4 @@ The script uses only the Python standard library.
 
 Board at Pier One for Lighthouse.
 The ride to Lighthouse takes 18 minutes.
+Fish Market is the intermediate stop.
