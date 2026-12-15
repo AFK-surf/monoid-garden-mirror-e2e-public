@@ -13,3 +13,5 @@ This fictional route runs from Pier One to North Beach.
 
 Run `python3 timetable.py` to print the schedule from `stops.csv`.
 The script uses only the Python standard library.
+
+Preview service includes one additional stop.
