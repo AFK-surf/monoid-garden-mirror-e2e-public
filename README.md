@@ -16,3 +16,4 @@ The script uses only the Python standard library.
 ## Rider notes
 
 Board at Pier One for Lighthouse.
+The ride to Lighthouse takes 18 minutes.
