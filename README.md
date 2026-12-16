@@ -1,6 +1,6 @@
 # Harbor Line
 
-**Weekday timetable** · Weft GitHub Mirroring demo
+**Weekday timetable** · Monoid Garden GitHub Mirroring demo
 
 This fictional route runs from Pier One to Lighthouse.
 
